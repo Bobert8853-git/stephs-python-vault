@@ -1,6 +1,8 @@
 import random as rand
 import time
 import os
+os.system('cls' if os.name == 'nt' else 'clear')
+
 
 max_num = rand.randint(2, 100)
 
